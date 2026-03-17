@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Copy Is On The Way — The Last Chapter</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FAF7F2;--dark:#1A1A1A;--gold:#B8943E;--gold-light:#D4B96A;--warm-gray:#6B6560;--light-gray:#E8E4DF;--off-white:#F5F2ED;--navy:#0D1B2A;--forest:#2D4A3E}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',Georgia,serif;background:var(--cream);color:var(--dark);line-height:1.7;font-size:18px;-webkit-font-smoothing:antialiased}
+
+/* ═══ CONFIRMATION ═══ */
+.confirm{background:var(--navy);color:var(--cream);padding:64px 24px 56px;text-align:center}
+.confirm .inner{max-width:600px;margin:0 auto}
+.check{width:64px;height:64px;background:var(--forest);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 24px}
+.check::after{content:'✓';font-size:28px;color:#fff;font-weight:700}
+.confirm-title{font-family:'Playfair Display',Georgia,serif;font-size:clamp(26px,4vw,36px);font-weight:700;margin-bottom:12px;line-height:1.25}
+.confirm-sub{font-size:17px;color:#B0ABA5;font-weight:300;line-height:1.7}
+.confirm-sub strong{color:var(--cream);font-weight:500}
+
+/* ═══ TODD BROWN FASCINATIONS ═══ */
+.fascinations{padding:64px 24px;background:var(--off-white);border-bottom:1px solid var(--light-gray)}
+.fasc-inner{max-width:660px;margin:0 auto}
+.fasc-label{font-size:12px;text-transform:uppercase;letter-spacing:3px;color:var(--gold);font-weight:600;margin-bottom:12px}
+.fasc-title{font-family:'Playfair Display',Georgia,serif;font-size:clamp(24px,3.5vw,30px);font-weight:700;color:var(--navy);margin-bottom:12px;line-height:1.3}
+.fasc-intro{font-size:17px;color:var(--warm-gray);font-weight:300;line-height:1.75;margin-bottom:36px}
+.fasc-item{padding:16px 0 16px 28px;border-bottom:1px solid var(--light-gray);position:relative;font-size:16px;color:var(--dark);line-height:1.6;font-weight:400}
+.fasc-item:first-child{border-top:1px solid var(--light-gray)}
+.fasc-item::before{content:'→';position:absolute;left:0;color:var(--gold);font-weight:700;font-size:17px}
+.fasc-item strong{color:var(--navy);font-weight:600}
+.fasc-item em{color:var(--warm-gray);font-weight:300;font-style:normal}
+
+/* ═══ FIVE TRAININGS ═══ */
+.trainings{padding:64px 24px;background:var(--cream);border-bottom:1px solid var(--light-gray)}
+.train-inner{max-width:660px;margin:0 auto}
+.train-label{font-size:12px;text-transform:uppercase;letter-spacing:3px;color:var(--gold);font-weight:600;margin-bottom:12px}
+.train-title{font-family:'Playfair Display',Georgia,serif;font-size:clamp(24px,3.5vw,30px);font-weight:700;color:var(--navy);margin-bottom:8px;line-height:1.3}
+.train-intro{font-size:17px;color:var(--warm-gray);font-weight:300;line-height:1.75;margin-bottom:40px}
+.train-card{background:#fff;border:1px solid var(--light-gray);padding:28px 28px 24px;margin-bottom:16px;position:relative;transition:border-color .2s}
+.train-card:hover{border-color:var(--gold)}
+.train-num{position:absolute;top:28px;right:28px;font-family:'Playfair Display',Georgia,serif;font-size:32px;font-weight:700;color:var(--light-gray);line-height:1}
+.train-card-label{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--gold);font-weight:600;margin-bottom:8px}
+.train-card-title{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:700;color:var(--navy);margin-bottom:10px;line-height:1.35;padding-right:48px}
+.train-card-body{font-size:15px;color:var(--warm-gray);line-height:1.7;font-weight:300;margin-bottom:12px}
+.train-card-hook{font-size:14px;color:var(--navy);font-weight:500;font-style:italic;padding-left:16px;border-left:3px solid var(--gold)}
+.train-card-phase{display:inline-block;font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:var(--forest);font-weight:600;background:rgba(45,74,62,0.08);padding:4px 10px;margin-top:10px}
+.train-note{font-size:14px;color:var(--warm-gray);font-weight:300;text-align:center;margin-top:28px;line-height:1.6}
+.train-note strong{color:var(--navy);font-weight:500}
+
+/* ═══ NEXT STEP — BOOK A CALL CTA ═══ */
+.next{padding:64px 24px;background:var(--cream)}
+.next-inner{max-width:620px;margin:0 auto}
+.next-label{font-size:12px;text-transform:uppercase;letter-spacing:3px;color:var(--gold);font-weight:600;margin-bottom:12px}
+.next-title{font-family:'Playfair Display',Georgia,serif;font-size:clamp(24px,3.5vw,30px);font-weight:700;color:var(--navy);margin-bottom:16px;line-height:1.3}
+.next-body{font-size:17px;color:var(--warm-gray);font-weight:300;line-height:1.75;margin-bottom:12px}
+.next-body strong{color:var(--dark);font-weight:500}
+.next-quote{font-family:'Playfair Display',Georgia,serif;font-size:18px;font-style:italic;color:var(--navy);border-left:3px solid var(--gold);padding-left:20px;margin:28px 0;line-height:1.6}
+
+.cta-box{text-align:center;margin-top:36px;padding:40px 32px;background:var(--off-white);border:1px solid var(--light-gray);border-radius:6px}
+.cta-box-title{font-family:'Playfair Display',Georgia,serif;font-size:22px;font-weight:700;color:var(--navy);margin-bottom:8px}
+.cta-box-sub{font-size:15px;color:var(--warm-gray);font-weight:300;margin-bottom:20px}
+.btn{display:inline-block;background:var(--gold);color:#fff;font-family:'Source Sans 3',sans-serif;font-size:17px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:17px 44px;border:none;cursor:pointer;text-decoration:none;transition:all .25s;box-shadow:0 4px 18px rgba(184,148,62,.28)}
+.btn:hover{background:var(--gold-light);transform:translateY(-1px);box-shadow:0 6px 24px rgba(184,148,62,.38)}
+.cta-note{margin-top:10px;font-size:13px;color:var(--warm-gray);font-weight:300}
+
+/* ═══ WHAT HAPPENS NOW ═══ */
+.timeline{padding:56px 24px;background:#fff;border-top:1px solid var(--light-gray);border-bottom:1px solid var(--light-gray)}
+.timeline .inner{max-width:560px;margin:0 auto}
+.tl-title{font-family:'Playfair Display',Georgia,serif;font-size:22px;font-weight:700;color:var(--navy);margin-bottom:28px;text-align:center}
+.tl-step{display:grid;grid-template-columns:40px 1fr;gap:16px;margin-bottom:20px;align-items:start}
+.tl-num{width:40px;height:40px;border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700;color:var(--gold)}
+.tl-name{font-size:16px;font-weight:600;color:var(--navy);margin-bottom:3px}
+.tl-desc{font-size:14px;color:var(--warm-gray);line-height:1.6;font-weight:300}
+
+.footer{padding:24px;background:var(--navy);text-align:center;font-size:12px;color:#4A4540}
+
+@media (max-width: 600px) {
+  .train-num { font-size: 24px; }
+  .btn { font-size: 15px; padding: 14px 32px; }
+}
+</style>
+
+</head>
+<body>
+
+<!-- ═══════ CONFIRMATION ═══════ -->
+
+<section class="confirm"><div class="inner">
+  <div class="check"></div>
+  <div class="confirm-title">Your copy of The Last Chapter is on the way.</div>
+  <div class="confirm-sub">Check your email for a confirmation. The book arrives in 3–5 business days.<br><strong>But don't wait for the mail — read what's below first.</strong></div>
+</div></section>
+
+<!-- ═══════ TODD BROWN FASCINATIONS ═══════ -->
+
+<section class="fascinations"><div class="fasc-inner">
+  <div class="fasc-label">While You Wait</div>
+  <div class="fasc-title">Here's what you'll find when you open the book.</div>
+  <div class="fasc-intro">Dog-ear these pages. They're the ones clients tell us changed how they think about their exit.</div>
+
+  <div class="fasc-item">The hidden metric called <strong>Transferable Enterprise Value</strong> that determines whether you exit with millions or walk away with a fraction — and why no CPA or attorney has ever explained it to you <em>(page 22)</em></div>
+
+  <div class="fasc-item">Why <strong>93% of businesses listed for sale never close</strong> — and the single differentiator shared by the 7% that do <em>(page 31)</em></div>
+
+  <div class="fasc-item">The <strong>"90-Day Absence Test"</strong> that reveals exactly how dependent your business is on you — in about 60 seconds of honest self-assessment <em>(page 47)</em></div>
+
+  <div class="fasc-item">How one HVAC owner's back office was <strong>wasting $27,000 a month</strong> on processes that should have been automated — and how those savings funded his entire exit preparation <em>(page 58)</em></div>
+
+  <div class="fasc-item">The <strong>exact sequence — Vision, Document, Scale, Exit</strong> — that turns tribal knowledge into transferable systems, and why doing it in reverse order (which most consultants recommend) destroys value <em>(page 64)</em></div>
+
+  <div class="fasc-item">What happened when Martin expected <strong>$15 million</strong> for his business and walked away with <strong>$2.5 million</strong> — and the one conversation that would have changed the outcome <em>(page 73)</em></div>
+
+  <div class="fasc-item">The <strong>five roles</strong> every trades/services business needs filled before a buyer will pay a premium — and the six-level "Delegation Ladder" that tells you exactly where each of your people stands today <em>(page 89)</em></div>
+
+  <div class="fasc-item">Why the creator of Minecraft sold for <strong>$2.5 billion</strong> and publicly said he'd never been more isolated — and what that means for a 59-year-old business owner whose identity is built into the company name <em>(page 112)</em></div>
+
+  <div class="fasc-item">The <strong>three commitments</strong> we include in every Transferable Exit System engagement — including a savings commitment that targets up to 50% reduction in your back-office costs, funded through our operations partner <em>(page 134)</em></div>
+
+  <div class="fasc-item">A complete <strong>Exit Readiness Self-Assessment</strong> you can take in 15 minutes that scores your business across six dimensions and tells you exactly where you stand — no advisor required <em>(page 148)</em></div>
+
+</div></section>
+
+<!-- ═══════ FIVE FOCUSED TRAININGS ═══════ -->
+
+<section class="trainings"><div class="train-inner">
+  <div class="train-label">Included With Your Book</div>
+  <div class="train-title">Five focused trainings we're sending you over the next two weeks.</div>
+  <div class="train-intro">Each one covers a specific piece of exit preparation that most business owners learn too late — usually in the middle of a deal, when it's too expensive to fix. You'll get one every 2–3 days, starting in your inbox this week.</div>
+
+  <div class="train-card">
+    <div class="train-num">01</div>
+    <div class="train-card-label">Training One</div>
+    <div class="train-card-title">Owner Dependency: The 90-Day Test That Determines If Your Business Is a Sellable Asset or a Job</div>
+    <div class="train-card-body">Every buyer — PE firm, strategic acquirer, even a family member taking over — asks one question before anything else: <strong>"Can this business run without the founder?"</strong> The answer determines whether your company sells at a premium or gets discounted to near-zero. This training walks you through the same 90-day absence test that PE firms use in due diligence, and shows you exactly where your business breaks without you.</div>
+    <div class="train-card-hook">"If your business can't run for 90 days without you — what you have isn't an asset. It's a liability with your name on the door."</div>
+    <div class="train-card-phase">Maps to: Phase 0 — Founder Dependency Score</div>
+  </div>
+
+  <div class="train-card">
+    <div class="train-num">02</div>
+    <div class="train-card-label">Training Two</div>
+    <div class="train-card-title">Deal Structure: Earnouts, Rollovers, and the 5 Buyer Types Nobody Explains Before LOI</div>
+    <div class="train-card-body">Most owners think selling a business means getting a check and walking away. The reality is far more complex — and if you don't understand deal structure before you receive a Letter of Intent, you'll make irreversible decisions in the worst possible moment. This training breaks down the five types of buyers (PE financial, strategic acquirer, management buyout, family succession, and direct acquisition partner), what each one optimizes for, and how earnouts, equity rollovers, seller financing, and working capital adjustments actually work.</div>
+    <div class="train-card-hook">"The right deal isn't always the highest price. It's the one that protects your interests, your people, and your legacy."</div>
+    <div class="train-card-phase">Maps to: Phase 3 — Deal Structuring</div>
+  </div>
+
+  <div class="train-card">
+    <div class="train-num">03</div>
+    <div class="train-card-label">Training Three</div>
+    <div class="train-card-title">The Valuation Gap: Why Your Business Is Worth Less Than You Think — And the 3 Numbers That Fix It</div>
+    <div class="train-card-body">33% of deal failures come from the seller's unrealistic price expectations. 84% of those pricing gaps run 11–30% wide. The problem isn't that the business is bad — it's that the owner has never seen their company through a buyer's eyes. This training introduces <strong>Transferable Enterprise Value</strong>: the number that survives the negotiation table. You'll learn the three numbers that determine it (adjusted EBITDA, risk-adjusted multiple, and documentation score) and see real before-and-after examples across three revenue bands.</div>
+    <div class="train-card-hook">"A man named Martin expected $15 million for his business. He walked away with $2.5 million. The gap wasn't the business — it was the preparation."</div>
+    <div class="train-card-phase">Maps to: Phase 1 — Value Gap Calculator</div>
+  </div>
+
+  <div class="train-card">
+    <div class="train-num">04</div>
+    <div class="train-card-label">Training Four</div>
+    <div class="train-card-title">The Buyer's Checklist: 12 Things PE Firms Look For That Most Owners Have Never Heard Of</div>
+    <div class="train-card-body">When a private equity firm evaluates your business, they're running a checklist you've never seen. Customer concentration? Revenue quality? Management depth? Documentation maturity? Technology stack? Each item on their list either adds to your multiple or subtracts from it. This training gives you the actual 12-point checklist PE buyers use — the same one we reverse-engineer during every Transferable Exit System engagement — and shows you how to score your own business against it before a buyer ever does.</div>
+    <div class="train-card-hook">"Every gap a buyer finds that you didn't already know about is a negotiation lever you just handed them for free."</div>
+    <div class="train-card-phase">Maps to: Phase 2 — Exit Readiness Scorecard</div>
+  </div>
+
+  <div class="train-card">
+    <div class="train-num">05</div>
+    <div class="train-card-label">Training Five</div>
+    <div class="train-card-title">The Identity Crisis: Why 75% of Owners Regret Selling — And How to Prevent It Before You Sign</div>
+    <div class="train-card-body">This is the one nobody talks about. The Exit Planning Institute found that 75% of business owners who sold reported profound regret within 12 months. Not because of the money. Because of the identity vacuum. When "What do you do?" no longer has an answer, most people unravel. Markus Persson sold Minecraft for $2.5 billion and said he'd never felt more isolated. Vinay Hiremath sold Loom for $975 million and called life after the exit "a haze." This training walks you through the <strong>Freedom Blueprint</strong> — the pre-exit plan that ensures you know exactly who you are and what you're walking toward, not just what you're walking away from.</div>
+    <div class="train-card-hook">"The real risk isn't financial. It's existential. And it's 100% preventable — if you plan for it before you sign."</div>
+    <div class="train-card-phase">Maps to: Phase 3 — Freedom Blueprint</div>
+  </div>
+
+  <div class="train-note">These trainings arrive by email over the next two weeks.<br><strong>Training 1 lands in your inbox within 48 hours.</strong></div>
+</div></section>
+
+<!-- ═══════ NEXT STEP — BOOK A CALL ═══════ -->
+
+<section class="next"><div class="next-inner">
+  <div class="next-label">One More Thing</div>
+  <div class="next-title">The book gives you the knowledge. The call gives you your number.</div>
+
+  <p class="next-body">Everything in <em>The Last Chapter</em> is designed to help you understand what drives exit value, what destroys it, and what the path from here to there looks like.</p>
+
+  <p class="next-body">But there's one thing the book can't give you: <strong>your specific number.</strong> The gap between what your business is worth today and what it could be worth with the right preparation.</p>
+
+  <p class="next-body">That number is different for every business. It depends on your revenue, your margins, your industry, your team, and how dependent the business is on you personally.</p>
+
+  <div class="next-quote">The owners who read the book and then get on the call always say the same thing: "I wish I'd known this number five years ago."</div>
+
+  <div class="cta-box">
+    <div class="cta-box-title">See your number. 30 minutes. No pitch.</div>
+    <div class="cta-box-sub">We'll walk through a quick diagnostic and show you the gap — in real dollars.</div>
+    <a href="#" class="btn">Book My Diagnostic Call</a>
+    <div class="cta-note">Free · 30 min · We take 4 new clients per quarter</div>
+  </div>
+</div></section>
+
+<!-- ═══════ WHAT HAPPENS NOW ═══════ -->
+
+<section class="timeline"><div class="inner">
+  <div class="tl-title">Here's what happens next.</div>
+  <div class="tl-step"><div class="tl-num">1</div><div><div class="tl-name">Your book ships in 1–2 business days.</div><div class="tl-desc">You'll receive a tracking email. Most orders arrive within 3–5 days.</div></div></div>
+  <div class="tl-step"><div class="tl-num">2</div><div><div class="tl-name">Check your inbox — 5 trainings over the next two weeks.</div><div class="tl-desc">Owner dependency, deal structure, valuation math, buyer checklists, and the identity crisis no one warns you about. One every 2–3 days. Each one takes 10 minutes and changes how you see your exit.</div></div></div>
+  <div class="tl-step"><div class="tl-num">3</div><div><div class="tl-name">Read the book. Take the self-assessment on page 148.</div><div class="tl-desc">That score tells you where you stand. If it's where you want to be — great. If not, you'll know exactly what to fix.</div></div></div>
+  <div class="tl-step"><div class="tl-num">4</div><div><div class="tl-name">Book a call when you're ready to see your number.</div><div class="tl-desc">No rush. No expiration. But the owners who move fastest tend to be the ones who've been thinking about this for years and just needed permission to start.</div></div></div>
+</div></section>
+
+<footer class="footer">
+  <p>&copy; 2026 The Arena Partners, LLC · 3555 Timmons Lane, Suite 1140, Houston, TX 77027</p>
+</footer>
+</body>
+</html>
